@@ -1,0 +1,43 @@
+# TridentPlus - Paper 1.20.1
+# 所有数值都可以在这里调整，修改后执行 /tridentplus reload 生效。
+
+enhanced:
+  # 投掷伤害倍率。原版三叉戟投掷基础伤害为 8。
+  damage-multiplier: 1.5
+  # 初速倍率。提高初速会同时增加射程。
+  velocity-multiplier: 1.35
+  # 近战攻击伤害加成（主手）。原版三叉戟近战伤害为 9。
+  melee-damage-bonus: 2.0
+
+orbit:
+  # 环绕模式最多造成多少次有效伤害，达到上限后立即回到背包。
+  max-hits: 10
+  # 每次环绕命中的伤害（无视原版受伤无敌帧，由 hit-cooldown-ticks 控制频率）。
+  damage-per-hit: 8.0
+  # 同一实体的两次环绕命中间隔（tick）。20 tick = 1 秒。
+  hit-cooldown-ticks: 8
+  # 环绕模式最长时间（tick）。即使没有打满 10 次，超时也会回到背包。
+  max-duration-ticks: 200
+  # 环绕半径（格）与环绕高度（相对玩家脚底）。
+  radius: 2.35
+  height: 1.15
+  # 环绕角速度（弧度/tick）。0.28 约等于 1.4 秒转一圈。
+  angular-speed: 0.28
+  # 环绕伤害检测：以玩家为中心的水平半径和垂直高度（格）。
+  # 实际范围至少会覆盖“环绕半径 + 1.65 格”。
+  hit-radius: 4.0
+  hit-height: 3.0
+  # 是否允许伤害其他玩家。false 时只伤害非玩家生物，且永远不会伤害投掷者。
+  affect-other-players: false
+  # 是否忽略盔甲架。
+  ignore-armor-stands: true
+  # 命中前清空目标的受伤无敌帧，保证环绕伤害能稳定打满。
+  reset-invulnerability: true
+  # 每次命中造成的击退强度。
+  knockback: 0.25
+
+return:
+  # 自定义忠诚返回的飞行速度（格/tick）。
+  speed: 1.15
+  # 投掷后最长飞行时间（tick）。超时后自动开始返回。
+  max-flight-ticks: 100

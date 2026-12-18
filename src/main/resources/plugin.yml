@@ -1,0 +1,19 @@
+name: TridentPlus
+version: 1.0.4
+main: com.minecraftwork.tridentplus.TridentPlusPlugin
+api-version: '1.20'
+description: Paper 1.20.1 enhanced trident with a loyal orbit return mode.
+author: Minecraft-Work
+
+commands:
+  tridentplus:
+    description: 获取强化三叉戟或重载插件。
+    usage: /tridentplus <give|reload>
+    aliases: [tplus, etrident]
+    permission: tridentplus.admin
+    permission-message: 你没有权限使用该命令。
+
+permissions:
+  tridentplus.admin:
+    description: 允许使用 TridentPlus 管理命令。
+    default: op
